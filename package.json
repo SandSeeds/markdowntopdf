@@ -23,7 +23,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/SandSeeds/markdowntopdf"
   },
   "dependencies": {
     "highlight.js": "^11.11.0",
